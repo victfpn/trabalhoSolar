@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Banco Simples</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Banco Simples</h1>
+
+    <section>
+      <h2>Criar Conta</h2>
+      <form id="formConta">
+        <input type="text" id="nomeBanco" placeholder="Nome do Banco" required>
+        <input type="number" id="saldoInicial" placeholder="Saldo Inicial" min="0" required>
+        <button type="submit">Criar Conta</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Contas</h2>
+      <ul id="listaContas"></ul>
+      <p id="saldoTotal"></p>
+    </section>
+
+    <section>
+      <h2>Transferir</h2>
+      <form id="formTransfer">
+        <select id="contaOrigem"></select>
+        <select id="contaDestino"></select>
+        <input type="number" id="valor" placeholder="Valor" min="0.01" step="0.01" required>
+        <button type="submit">Transferir</button>
+      </form>
+      <p id="mensagem"></p>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
